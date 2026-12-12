@@ -1,0 +1,6 @@
+{
+  "name": "صدقة جارية على أبي",
+  "description": "تطبيق مصحف القرآن الكريم الشامل صدقة جارية على الوالد رحمه الله، يدعم القراءة بدون إنترنت، التفاسير المتعددة، التلاوة الصوتية، الختمات وسجل القراءة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
