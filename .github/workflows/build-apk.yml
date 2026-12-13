@@ -51,7 +51,7 @@ jobs:
 
           mkdir -p /home/runner/work/-/-/debug
           keytool -genkeypair -v \
-            -keystore /home/runner/work/-/-/debug/debug.keystore \
+            -keystore /home/runner/work/-/-/debug.keystore \
             -storepass android \
             -keypass android \
             -alias androiddebugkey \
@@ -59,6 +59,8 @@ jobs:
             -keysize 2048 \
             -validity 10000 \
             -dname "CN=Android Debug,O=Android,C=US"
+
+          cp /home/runner/work/-/-/debug.keystore /home/runner/work/-/-/debug/debug.keystore
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
